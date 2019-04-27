@@ -10,5 +10,5 @@ The Yb-Boy is a small piece of portable electronics constructed using a matrix k
 * [bitArray.h](./bitArray.h)
 
 ## Software UI Libraries
-* [Menu.h](./Menu.h)
+* [menu.h](./menu.h)
 * [graph.h](./graph.h)
