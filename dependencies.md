@@ -1,3 +1,8 @@
 The yb-boy is constructed using the following products from adafruit.
 
+* [Hammond 1590B Enclosure](https://www.digikey.com/product-detail/en/hammond-manufacturing/1590B/HM151-ND/131015) - $8.34
 * [1.8" ST7735 TFT Screen with SD Card](https://www.adafruit.com/product/358)
+* [Feather M4 Express](https://www.adafruit.com/product/3857) - $22.95
+* [Membrane 3x4 Matrix Keypad](https://www.adafruit.com/product/419) - $3.95
+* [500mAh Li-Ion Battery](https://www.adafruit.com/product/1578) - $7.95
+    * **Note!** You can get a 2000mAh that'll fit in the box just fine for $13 dollars from adafruit.
