@@ -7,3 +7,4 @@ The yb-boy is constructed using the following products from adafruit for a total
 * [500mAh Li-Ion Battery](https://www.adafruit.com/product/1578) - $7.95
     * **Note!** You can get a 2000mAh that'll fit in the box just fine for $13 dollars from adafruit.
 
+The matrix keypad needs to be cut down with care taken for the wires, and holes milled out for the screen. 
