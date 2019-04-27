@@ -4,4 +4,10 @@ Welcome to the yb-boy wiki!
 The Yb-Boy is a small piece of portable electronics constructed using a matrix keypad, 1.8" ST7735 LCD, and a feather M4 express board.
 
 # Contents
-1. [Menu.h](./menu.h)
+## Hardware Interface Libraries
+* [input.h](./input.h)
+* [lcd.h](./lcd.h)
+* [bitArray.h](./bitArray.h)
+
+## Software UI Libraries
+* [Menu.h](./Menu.h)
