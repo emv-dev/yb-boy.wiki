@@ -1,3 +1,4 @@
+## Hardware
 The yb-boy is constructed using the following products from adafruit for a total of $55.14
 
 * [Hammond 1590B Enclosure](https://www.digikey.com/product-detail/en/hammond-manufacturing/1590B/HM151-ND/131015) - $8.34
@@ -8,3 +9,8 @@ The yb-boy is constructed using the following products from adafruit for a total
     * **Note!** You can get a 2000mAh that'll fit in the box just fine for $13 dollars from adafruit.
 
 The matrix keypad needs to be cut down with care taken for the wires, and holes milled out for the screen. 
+
+## Software
+
+Since the box is constructed so heavily from adafruit components it relies on the tutorials listed with the products but for reproducibility, the explicit libraries used will be included here.
+
