@@ -9,6 +9,7 @@
 #define BACKGROUND ST7735_BLACK
 ```
 
+* Set background as a option in the header file.
 
 ## Hardware Pre-requisites
 
