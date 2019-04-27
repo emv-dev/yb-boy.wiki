@@ -21,3 +21,8 @@ Since the box is constructed so heavily from adafruit components it relies on th
 * [Adafruit ST7735 and ST7789 Library](https://github.com/adafruit/Adafruit-ST7735-Library) version 1.2.8
 * [Keypad by Mark Stanley, Alexander Brevig](https://playground.arduino.cc/Code/Keypad/#CurrentVersion) version 3.1.1
 * [RTClib by Adafruit](https://github.com/adafruit/RTClib) version 1.2.0
+
+### Built-in Libraries
+
+* SPI version 1.0
+* Wire version 1.3.0
