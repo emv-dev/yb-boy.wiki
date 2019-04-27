@@ -15,7 +15,7 @@ The matrix keypad needs to be cut down with care taken for the wires, and holes 
 Since the box is constructed so heavily from adafruit components it relies on the tutorials listed with the products but for reproducibility, the explicit libraries used will be included here.
 
 * Compiled using Arduino 1.8.9
-** Libraries were installed using the Library Manager in the IDE, but external links are given here for reference.
+    * Libraries were installed using the Library Manager in the IDE, but external links are given here for reference.
 
 * [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library) version 1.4.8
 * [Adafruit ST7735 and ST7789 Library](https://github.com/adafruit/Adafruit-ST7735-Library) version 1.2.8
