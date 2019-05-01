@@ -23,6 +23,7 @@ Since the box is constructed so heavily from adafruit components it relies on th
 * [RTClib by Adafruit](https://github.com/adafruit/RTClib) version 1.2.0
 * [Adafruit SPIFlash](https://github.com/adafruit/Adafruit_SPIFlash) version 2.0.1
     * For storing values upon reset in the Express line of boards that adafruit sells.
+* [ArduinoJSON](https://arduinojson.org/?utm_source=meta&utm_medium=library.properties) version 6.10.1
 ### Built-in Libraries
 
 * SPI version 1.0
