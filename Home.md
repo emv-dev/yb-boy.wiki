@@ -17,3 +17,7 @@ I've designed a menu.h interface for implementing multiple programs so one can u
 ## Software UI Libraries
 * [menu.h](./menu.h)
 * [graph.h](./graph.h)
+
+## Application Libraries
+
+* [temperatureController.h](./temperatureController.h)
