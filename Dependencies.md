@@ -2,6 +2,7 @@
 * Install Arduino 1.8.9 or newer.
 * Check out the guide on [Feather M4 Express](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51) to install the board using the board manager.
 * Install the libraries listed in **Software** below using the Arduino library manager.
+* Update the pinouts in `input.cpp` and `lcd.h`
 
 ## Hardware
 The yb-boy is constructed using the following products from adafruit for a total of $55.14
