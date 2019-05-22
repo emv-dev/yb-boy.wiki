@@ -1,3 +1,7 @@
+# Outline for Installation
+* Install Arduino 1.8.9 or newer.
+* Check out the guide on [Feather M4 Express](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51)
+
 ## Hardware
 The yb-boy is constructed using the following products from adafruit for a total of $55.14
 
@@ -28,7 +32,3 @@ Since the box is constructed so heavily from adafruit components it relies on th
 
 * SPI version 1.0
 * Wire version 1.3.0
-
-## Outline for Installation
-* Install Arduino 1.8.9 or newer.
-* Check out the guide on [Feather M4 Express](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51)
