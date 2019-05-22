@@ -30,4 +30,4 @@ Since the box is constructed so heavily from adafruit components it relies on th
 * Wire version 1.3.0
 
 ## Outline for Installation
-* Check out the installation guide link on the [Feather M4 Express](https://www.adafruit.com/product/3857) page.
+* Check out the guide on [Feather M4 Express](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51)
