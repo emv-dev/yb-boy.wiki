@@ -28,3 +28,6 @@ Since the box is constructed so heavily from adafruit components it relies on th
 
 * SPI version 1.0
 * Wire version 1.3.0
+
+## Outline for Installation
+* Check out the installation guide link on the [Feather M4 Express](https://www.adafruit.com/product/3857) page.
