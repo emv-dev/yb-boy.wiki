@@ -5,7 +5,7 @@ The Yb-Boy is a small piece of portable electronics constructed using a matrix k
 
 I've designed a menu.h interface for implementing multiple programs so one can use the Yb-Boy for multiple purposes as one needs fit. Perhaps for plotting and datalogging, or mapping data and fitting parameters.
 
-I've programmed the following applications so far.
+I've programmed the following applications so far. See [Dependencies](./dependencies) for software installation instructions.
 
 ## Applications
 * M4TempController.ino (See source code for documentation)
