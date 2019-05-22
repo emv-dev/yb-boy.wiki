@@ -8,7 +8,8 @@ I've designed a menu.h interface for implementing multiple programs so one can u
 I've programmed the following applications so far. See [Dependencies](./dependencies) for software installation instructions.
 
 ## Applications
-* M4TempController.ino (See source code for documentation)
+* M4TempController.ino 
+    * See source code for documentation
 
 # Contents
 [Dependencies](./dependencies)
