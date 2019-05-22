@@ -30,4 +30,5 @@ Since the box is constructed so heavily from adafruit components it relies on th
 * Wire version 1.3.0
 
 ## Outline for Installation
+* Install Arduino 1.8.9 or newer.
 * Check out the guide on [Feather M4 Express](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51)
