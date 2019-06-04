@@ -16,6 +16,7 @@ You're going to need to switch the pinouts depending on how you wired up your pa
 
 Note that they use instances `eom` and `ram` of the classes `TemperatureController` and `GeneralController` respectively. See [temperatureController.h](./temperatureController.h) for more info.
 
+We've implemented an external switch to switch from the YbBoy to an external temperature controller, this external switch also drives a boolean signal connected to `SWITCHPIN`. If you don't have or don't want this functionality remove all instances of `SWITCHPIN` from the code. When the boolean signal is activated in some sense, the YbBoy ceases integrating and RAM locking and only logs data.
 
 ## Once you've compiled
 Congratulations you now have a working temperature controller..
