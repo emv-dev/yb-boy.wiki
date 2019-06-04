@@ -8,8 +8,12 @@ I've designed a menu.h interface for implementing multiple programs so one can u
 I've programmed the following applications so far. See [Dependencies](./dependencies) for software installation instructions.
 
 ## Applications
-* [M4TempController.ino](./M4TempController.ino)
-    * Also see source code for documentation
+* [M4TempController.ino](./M4TempController.ino) Killer Features!
+    * Temperature, Voltage Drive, and RAM Drive SD Card Logging.
+    * Ability to rotate the screen for a variety of lab setups.
+    * Full exponential notation for PI loop parameters! Set your total gain to -3.14e-5 using the numeric keypad!
+    * Fully customizable locking routines! Just add your own functions to the `temperatureController` or `generalController` classes in your own code! Or modify the included ones! You can also inherit from these classes and overload your own method, just as `generalController` does. See the `temperatureController.h` source for more.
+    * PI Gain settings are saved even if you power cycle! Don't fear losing your parameters ever again! They're saved directly to the hardwired 2MB express SPI memory chips available on every adafruit express board!
 
 # Contents
 [Dependencies](./dependencies)
