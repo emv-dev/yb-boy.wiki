@@ -11,7 +11,7 @@ You're going to need to switch the pinouts depending on how you wired up your pa
 
 ![](https://github.com/collegefishies/yb-boy/blob/v1.x/imgs/code/analogPins.png)
 
-Note that they use instances `eom` and `ram` of the classes `TemperatureController` and `GeneralController` respectively. See [./temperatureController.h] for more info.
+Note that they use instances `eom` and `ram` of the classes `TemperatureController` and `GeneralController` respectively. See [temperatureController.h](./temperatureController.h) for more info.
 
 
 ## Once you've compiled
