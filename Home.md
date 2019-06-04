@@ -8,7 +8,7 @@ I've designed a menu.h interface for implementing multiple programs so one can u
 I've programmed the following applications so far. See [Dependencies](./dependencies) for software installation instructions.
 
 ## Applications
-* [M4TempController.ino](./M4TempController.ino) Killer Features!
+* [M4TempController.ino](./M4TempController.ino) **Killer Features!**
     * Temperature, Voltage Drive, and RAM Drive SD Card Logging.
     * Ability to rotate the screen for a variety of lab setups.
     * Full exponential notation for PI loop parameters! Set your total gain to -3.14e-5 using the numeric keypad!
