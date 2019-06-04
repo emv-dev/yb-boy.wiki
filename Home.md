@@ -16,6 +16,7 @@ I've programmed the following applications so far. See [Dependencies](./dependen
     * Fully customizable locking routines! Just add your own functions to the `temperatureController` or `generalController` classes in your own code! Or modify the included ones! You can also inherit from these classes and overload your own method, just as `generalController` does. See the `temperatureController.h` source for more.
     * PI Gain settings are saved even if you power cycle! Don't fear losing your parameters ever again! They're saved directly to the hardwired 2MB express SPI memory chips available on every adafruit express board!
     * Adding your own settings is a breeze! Define a void function and add it to an `menu` class object and no ones the wiser!
+    * Runs off of battery power seamlessly! Never worry about power outages again!
 
 # Contents
 [Dependencies](./dependencies)
