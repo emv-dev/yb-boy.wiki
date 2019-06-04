@@ -18,7 +18,7 @@ I've programmed the following applications so far. See [Dependencies](./dependen
     * Adding your own settings is a breeze! Define a void function and add it to an `menu` class object and no ones the wiser!
     * Runs off of battery power seamlessly! Never worry about power outages again!
     * Pre-written resizable graphing classes! Got something you want to log and display? Use simple graphing commands to get yourself set up in no time! Your $2000 thorlab temperature controllers can't do that!
-
+    * **Some assembly required.** You need to construct a 3.3V to lab voltage converter for driving your circuits. See ()[] for more
 # Contents
 [Dependencies](./dependencies)
 
