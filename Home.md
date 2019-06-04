@@ -17,7 +17,7 @@ I've programmed the following applications so far. See [Dependencies](./dependen
     * PI Gain settings are saved even if you power cycle! Don't fear losing your parameters ever again! They're saved directly to the hardwired 2MB express SPI memory chips available on every adafruit express board!
     * Adding your own settings is a breeze! Define a void function and add it to an `menu` class object and no ones the wiser!
     * Runs off of battery power seamlessly! Never worry about power outages again!
-    * Pre-written graphing classes! Got something you want to log and display? Use simple graphing commands to get yourself set up in no time! Your analog circuits can't do that!
+    * Pre-written graphing classes! Got something you want to log and display? Use simple graphing commands to get yourself set up in no time! Your $2000 thorlab temperature controllers can't do that!
 
 # Contents
 [Dependencies](./dependencies)
