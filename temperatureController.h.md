@@ -7,4 +7,7 @@ Their definition is given in `temperatureController.h` and is shown below for v1
 
 ## To use these classes!
 
-Call `setVoltage` and `setResolution` as shown in [./M4]
+Call `setVoltage` and `setResolution` as shown in [M4TempController.ino](./M4TempController.ino). 
+
+* `setVoltage` defines the voltage that power supply voltage that the M4 is running against. This is an important number because it specifies the accuracy with which temperatures and voltages are read out from the Thermistor classes and quite possibly analogOutputs. I've forgotten. Just set it to be the voltage that your board uses! For the feather M4 that's 3.3 volts, which is accurate enough for us.
+* `setResolution` let's the program know both what your board is capable of and to use that resolution in calculations of actual values taken from analogRead. This is important as otherwise you'll get back **undefined** behavior if you don't set this. It also let's you use the full power of the board as by default, if I recall correctly, arduino uses 10 bits only. The feather M4 has 12 bits!
