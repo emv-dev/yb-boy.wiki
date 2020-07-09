@@ -1,5 +1,5 @@
 # Outline for Installation
-* Install Arduino 1.8.9 or newer. (If it fails run to the same version numbers given here)
+* Install Arduino 1.8.9 or newer. (If it fails run, or install anything, use the same version numbers given here.)
 * Check out the guide on [Feather M4 Express](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51) to install the board using the board manager.
 * Install the libraries listed in **Software** below using the Arduino library manager.
 * Update the pinouts in `input.cpp` and `lcd.h` for your particular build.
