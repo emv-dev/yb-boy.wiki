@@ -1,3 +1,12 @@
+# Important Note for MacOS users
+
+In version MacOS 10.15, 32 bit program support was removed. Below Arduino 1.8.10 will not compile as they are using 32 bit compilation tools.
+
+While >=1.8.11 (up to 1.8.13) seems to compile, it is unable to download libraries using the Arduino Library Manager.
+
+A work around is to download 1.8.9 for downloading libraries and using the modern version for compiling. For your sanity rename the apps to include the version numbers before you install.
+
+
 # Outline for Installation
 * Install Arduino 1.8.9 or newer. (If it fails run, or install anything, use the same version numbers given here.)
 * Check out the guide on [Feather M4 Express](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51) to install the board using the board manager.
